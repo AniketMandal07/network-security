@@ -1,0 +1,6 @@
+[ 2025-11-05 19:01:29,685 ] 1025 httpx - INFO - HTTP Request: GET https://dagshub.com/api/v1/user "HTTP/1.1 200 OK"
+[ 2025-11-05 19:01:29,691 ] 107 dagshub - INFO - Accessing as AniketMandal07
+[ 2025-11-05 19:01:30,712 ] 1025 httpx - INFO - HTTP Request: GET https://dagshub.com/api/v1/repos/AniketMandal07/network-security "HTTP/1.1 200 OK"
+[ 2025-11-05 19:01:31,683 ] 1025 httpx - INFO - HTTP Request: GET https://dagshub.com/api/v1/user "HTTP/1.1 200 OK"
+[ 2025-11-05 19:01:31,685 ] 107 dagshub - INFO - Initialized MLflow to track repo "AniketMandal07/network-security"
+[ 2025-11-05 19:01:31,686 ] 107 dagshub - INFO - Repository AniketMandal07/network-security initialized!
